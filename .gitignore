@@ -2,4 +2,7 @@
 *.pth
 *.bin
 *.ckpt
-data/
+
+sap_rpt_oss_api/artifacts/
+tabpfn_client_api/artifacts/
+traditional/artifacts/
