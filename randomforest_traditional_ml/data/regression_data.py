@@ -3,7 +3,7 @@ from sklearn.datasets import load_diabetes
 from sklearn.model_selection import train_test_split
 
 def load_regression_data(test_size=0.2, random_state=42):
-    print("Traditional ML: fetching data...")
+    print("RandomForest ML: fetching data...")
 
     data = load_diabetes()
     X = pd.DataFrame(data.data, columns=data.feature_names)

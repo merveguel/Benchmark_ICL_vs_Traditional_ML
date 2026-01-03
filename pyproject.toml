@@ -3,7 +3,7 @@ requires = ["setuptools"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "sap-rpt"
+name = "benchmark_icl_vs_traditional_ml"
 version = "0.1.0"
 
 [tool.setuptools.packages.find]

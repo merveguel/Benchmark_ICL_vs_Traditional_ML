@@ -1,7 +1,7 @@
 import joblib
 
 def save_model(model, path):
-    print("Traditional ML: saving model...")
+    print("RandomForest ML: saving model...")
 
     joblib.dump(model, path)
 

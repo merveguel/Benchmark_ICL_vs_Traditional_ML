@@ -7,9 +7,10 @@ from transformers import AutoModel
 X_train, X_test, y_train, y_test = load_classification_data()
 
 model = train_rf_classifier(X_train, y_train)
-accuracy = evaluate_classification(model, X_test, y_test)
+report = evaluate_classification(model, X_test, y_test)
 
-print(f"SAP_RPT huggingface Accuracy: {accuracy:.3f}")
+# print(f"SAP_RPT huggingface Accuracy: {accuracy:.3f}")
+print(report)
 
 # To store the model -> final model(checkpoint)
 save_model(model, "sap_rpt_oss_api/artifacts/rf_classifier.joblib")
