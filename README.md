@@ -12,7 +12,7 @@ pip install -r requirements.txt
 
 Imports
 TabDPT is installed from its TabDPT folder as editable package -> python -m pip install -e .
-pip instal XXX
+pip install XXX
 pip install git+https://github.com/SAP-samples/sap-rpt-1-oss
 
 
